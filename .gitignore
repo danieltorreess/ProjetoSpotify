@@ -1,0 +1,39 @@
+# Ignore ambiente virtual
+.venv/
+venv/
+
+# Ignore arquivos de configuração sensíveis
+.env
+
+# Ignore arquivos temporários do sistema
+.DS_Store
+Thumbs.db
+
+# Ignore arquivos do VSCode
+.vscode/
+
+# Ignore arquivos Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore dados gerados
+/data/*.xlsx
+!data/kworb_*.xlsx  # Exceto arquivos fonte do kworb
+!data/*.png          # Exceto imagens usadas no dashboard
+
+# Ignore Power BI export
+*.pbix
+
+# Ignore arquivos temporários de execução
+*.log
+*.bak
+
+# Ignore notebooks (se usar futuramente)
+.ipynb_checkpoints/
+
+# Ignore pacotes comprimidos
+*.zip
+*.tar.gz
+*.rar
